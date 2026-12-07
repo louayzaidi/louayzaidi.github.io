@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iyadh Explores Plan</title>
+<meta name="claude:search" content="A one-page website pitching how to restart the Iyadh Explores Instagram account as a brand. It shows three carousel posts, three stories in phone frames, video concepts, a launch-week calendar, a DM reply, a three-month plan, an idea board and a checklist of questions. It looks like a sunlit travel poster with a boarding pass, in black, sand and sun gold.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a warm, confident pitch to a travel founder, read on a phone
+   IDEA a boarding pass and a trip itinerary: "check in for a week", every section is a stop
+   PICTURE sunset photo from his own archive, full bleed, with a boarding pass from @iyadhbenmrad to @iyadh_explores
+   COLOUR ink #0E1A1F bands, warm sand ground, sun gold #F4B63F from the photo as the one accent
+   TYPE Anton (his stories' lettering) + Manrope
+   LAYOUT laptop: photo full width, title bottom left, pass bottom right; phone: photo, title, pass stacked */
+:root{color-scheme:light dark;--bg:light-dark(#F4EEE3,#0B1418);--card:light-dark(#FBF8F2,#13222A);--ink:light-dark(#0E1A1F,#F1EADF);--mute:light-dark(#55605F,#AEB8B6);--line:light-dark(#DCD3C3,#25363D);--gold:#F4B63F;--goldtx:light-dark(#8A5D0B,#F4B63F);--deep:#0E1A1F;--display:"Anton","Impact","Arial Narrow",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Manrope","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding:clamp(48px,7vw,96px) 0}
+h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(38px,5.4vw,64px);line-height:1;margin:0;letter-spacing:.005em;text-wrap:balance}
+h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(24px,2.4vw,30px);line-height:1.05;margin:0}
+.kick{font-weight:800;font-size:15px;color:var(--goldtx);margin:0 0 10px}
+.lede{font-size:clamp(17px,1.6vw,19px);max-width:62ch;margin:16px 0 0;color:var(--mute)}
+.pill{display:inline-block;font-size:13px;font-weight:800;padding:4px 12px;border-radius:999px;background:var(--gold);color:var(--deep);white-space:nowrap}
+.pill.ghost{background:none;border:1.5px solid var(--line);color:var(--ink)}
+.dark{background:var(--deep);color:#F1EADF;--ink:#F1EADF;--mute:#B9C3C1;--line:#2A3B42;--card:#14242B;--goldtx:#F4B63F}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:relative;z-index:5;background:var(--deep);color:#F1EADF}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:60px}
+.mark{font-family:var(--display);font-size:22px;letter-spacing:.02em;text-decoration:none;white-space:nowrap;font-style:italic}
+.mark span{font-family:"Manrope",sans-serif;font-style:normal;font-weight:500;font-size:15px;letter-spacing:.06em;margin-left:4px}
+.nav{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;font-size:14px;font-weight:700;margin-left:auto}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;text-decoration:none;color:#C9D1CF;white-space:nowrap;padding:10px 0}
+.nav a:hover{color:var(--gold)}
+@media (min-width:900px){.top{position:sticky;top:0}}
+@media (max-width:899px){.top .wrap{flex-wrap:wrap;gap:0 16px;padding-top:8px}.nav{margin-left:0;width:100%}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top">IYADH<span>EXPLORES</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#brand">Brand</a><a href="#posts">Posts</a><a href="#stories">Stories</a><a href="#videos">Videos</a><a href="#week">The week</a><a href="#dms">DMs</a><a href="#plan">3 months</a><a href="#ideas">Idea board</a><a href="#questions">Questions</a><a href="#ask">The ask</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;background:var(--deep);color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,31,.15) 0%,rgba(14,26,31,.05) 35%,rgba(14,26,31,.78) 100%)}
+.hero .wrap{position:relative;z-index:2;min-height:min(92svh,860px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,56px);align-items:end;padding-top:clamp(120px,22vh,240px);padding-bottom:clamp(28px,5vw,56px)}
+.hero h1{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(64px,11vw,156px);line-height:.88;margin:0;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+.hero p{font-size:clamp(17px,1.7vw,20px);max-width:44ch;margin:18px 0 0;color:#F3ECE1}
+.hero small{display:block;margin-top:18px;font-size:14px;color:#D9D2C6}
+.pass{display:grid;grid-template-columns:minmax(0,1fr) 112px;background:#FBF8F2;color:var(--deep);border-radius:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);overflow:hidden;justify-self:end;width:100%;max-width:470px}
+.pass .main{padding:0 0 16px}
+.pass .head{background:var(--gold);padding:10px 18px;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:13px}
+.pass .head b{font-family:var(--display);font-weight:400;font-size:20px;letter-spacing:.02em}
+.route{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center;padding:14px 18px 6px}
+.route div:last-child{text-align:right}
+.route small{display:block;font-size:12px;color:#6B7370;margin:0}
+.route b{display:block;font-size:15px;overflow-wrap:anywhere}
+.route strong{font-family:var(--display);font-weight:400;font-size:34px;line-height:1}
+.route i{font-style:normal;font-size:22px;color:#8A5D0B}
+.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 12px;padding:8px 18px 0}
+.fields small{display:block;font-size:12px;color:#6B7370}
+.fields b{font-size:14px;line-height:1.3;display:block}
+.stub{border-left:2px dashed #CFC5B3;position:relative;padding:14px 12px;display:flex;flex-direction:column;justify-content:space-between;background:#F6F0E4}
+.stub::before,.stub::after{content:"";position:absolute;left:-11px;width:20px;height:20px;border-radius:50%;background:var(--deep)}
+.stub::before{top:-10px}.stub::after{bottom:-10px}
+.stub p{margin:0;font-size:12px;font-weight:700;line-height:1.35;color:var(--deep)}
+.bars{height:64px;background:repeating-linear-gradient(90deg,#0E1A1F 0 2px,transparent 2px 4px,#0E1A1F 4px 5px,transparent 5px 8px,#0E1A1F 8px 11px,transparent 11px 13px)}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:42svh}.pass{justify-self:stretch;max-width:none}}
+@media (max-width:760px){.hero::after{background:linear-gradient(180deg,rgba(14,26,31,.1) 0%,rgba(14,26,31,.5) 34%,rgba(14,26,31,.88) 100%)}}
+@media (max-width:420px){.fields{grid-template-columns:1fr 1fr}.pass{grid-template-columns:minmax(0,1fr) 72px}.route strong{font-size:28px}.route{gap:4px;padding-left:14px;padding-right:14px}.route b{font-size:12px}}
+</style>
+<section class="hero" id="top">
+  <img src="img/hero.jpg" alt="Surfers carrying their boards across the sand at sunset in Morocco" width="2200" height="1467" fetchpriority="high">
+  <div class="wrap">
+    <div>
+      <h1>Home by<br>day two.</h1>
+      <p>How I’d restart @iyadh_explores as a brand that stands on its own, told by the people who travel with it. Every post, story and reel here is built from Iyadh Explores’ own photos.</p>
+      <small>Brand &amp; Community Manager test · Louay Zaidi · December 2026</small>
+    </div>
+    <div class="pass" aria-label="Boarding pass: from @iyadhbenmrad to @iyadh_explores, boarding Monday 14 December">
+      <div class="main">
+        <div class="head"><b>BOARDING PASS</b><span>Check in for a week</span></div>
+        <div class="route">
+          <div><small>From</small><strong>201K</strong><b>@iyadhbenmrad</b></div>
+          <i aria-hidden="true">✈</i>
+          <div><small>To</small><strong>2.8K</strong><b>@iyadh_explores</b></div>
+        </div>
+        <div class="fields">
+          <div><small>Boarding</small><b>Mon 14 Dec</b></div>
+          <div><small>Gate</small><b>The Aslema reel</b></div>
+          <div><small>Class</small><b>Simplicity</b></div>
+          <div><small>Passenger</small><b>Young Tunisian professionals</b></div>
+          <div><small>Language</small><b>EN · FR · Derja</b></div>
+          <div><small>Seat</small><b>Always the people</b></div>
+        </div>
+      </div>
+      <div class="stub"><p>Feel home by day two.</p><div class="bars" aria-hidden="true"></div><p>IE · 2026</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.brandband{background:var(--gold);color:var(--deep)}
+.bgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,72px);align-items:end}
+.langs{display:flex;gap:6px;margin-bottom:18px}
+.langs button{min-height:44px;min-width:64px;padding:6px 14px;border:2px solid var(--deep);background:none;border-radius:999px;font-weight:800;cursor:pointer;color:var(--deep)}
+.langs button[aria-pressed=true]{background:var(--deep);color:var(--gold)}
+.line{font-family:var(--display);text-transform:uppercase;font-size:clamp(34px,5vw,64px);line-height:1;margin:0}
+.line span{display:block;opacity:.55}
+.line strong{display:block;font-weight:400;font-size:1.35em;opacity:1}
+.promise{font-size:clamp(18px,2vw,22px);font-weight:800;margin:20px 0 0}
+.bside p{margin:0 0 14px;font-size:17px}
+.bside b{font-weight:800}
+.note{font-size:13px;opacity:.75}
+@media (max-width:760px){.bgrid{grid-template-columns:1fr}}
+</style>
+<section class="brandband band" id="brand">
+  <div class="wrap bgrid">
+    <div>
+      <div class="langs" role="group" aria-label="Language of the brand line">
+        <button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="fr" aria-pressed="false">FR</button><button type="button" data-l="dz" aria-pressed="false">Derja</button>
+      </div>
+      <p class="line" id="bline" aria-live="polite"><span>Sometimes a mood.</span><span>Sometimes a place.</span><span>Sometimes an adventure.</span><strong>Always the people.</strong></p>
+      <p class="promise" id="bpromise">Check in for a week. Feel home by day two.</p>
+    </div>
+    <div class="bside">
+      <p><b>Who it’s for:</b> young Tunisian professionals who want another way to travel, where no one is the main character and the group is the story.</p>
+      <p><b>How it speaks:</b> a trilingual account, in English, French and Derja, mixed the way our travellers talk. Switch the line to hear it.</p>
+      <p><b>Values in every post and every chat:</b> Authenticity, Empathy &amp; Joy, Inclusivity, Intention.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.start{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.figs div{border-top:3px solid var(--ink);padding-top:10px}
+.figs b{font-family:var(--display);font-weight:400;font-size:clamp(36px,4.4vw,54px);line-height:1;display:block}
+.figs span{font-size:14px;color:var(--mute)}
+.rules{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.rules li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.rules b{display:block;font-size:17px}
+.rules span{color:var(--mute);font-size:15px}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.steps3 div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.steps3 h3{color:var(--goldtx)}
+.steps3 b{display:block;margin:8px 0 6px;font-size:15px;line-height:1.4}
+.steps3 p{margin:0;font-size:15px;color:var(--mute)}
+.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.proof div{border-top:3px solid var(--gold);padding-top:10px}
+.proof b{font-family:var(--display);font-weight:400;font-size:clamp(30px,3.4vw,42px);line-height:1;display:block}
+.proof small{display:block;font-weight:800;font-size:13px;margin-bottom:6px}
+.proof p{margin:6px 0 0;font-size:15px;color:var(--mute)}
+.sub{margin-top:clamp(40px,6vw,72px)}
+@media (max-width:860px){.start{grid-template-columns:1fr}.steps3,.proof{grid-template-columns:1fr}}
+@media (max-width:420px){.figs{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band">
+  <div class="wrap">
+    <div class="start">
+      <div>
+        <p class="kick">Where we start</p>
+        <h2>The audience follows Iyadh. The trips need a brand.</h2>
+        <p class="lede">Every trip depends on Iyadh being on camera, and a brand that can’t post without him can’t grow past him. The fix is not to hide him: it’s to let the guests tell the story, with Iyadh as their host.</p>
+        <div class="figs">
+          <div><b>201K</b><span>followers on @iyadhbenmrad</span></div>
+          <div><b>2.8K</b><span>followers on @iyadh_explores</span></div>
+          <div><b>3</b><span>posts there, nothing new since May</span></div>
+        </div>
+        <p class="note" style="margin-top:10px">Instagram profiles, 6 December 2026</p>
+      </div>
+      <div>
+        <p class="kick">Our motto</p>
+        <h2>Simplicity.</h2>
+        <ul class="rules" style="margin-top:22px">
+          <li><b>One idea per post</b><span>A week, a postcard, a feeling. Never three messages at once.</span></li>
+          <li><b>One line per slide</b><span>The photo tells it. The words only point at it.</span></li>
+          <li><b>One next step</b><span>Comment a keyword, send a DM, book. Never more than one ask.</span></li>
+          <li><b>Told through our guests’ eyes</b><span>Their POV clips on Osmo and GoPro, post-trip interviews, and posts co-authored with them so each story reaches their friends too.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub">
+      <p class="kick">Iyadh’s role</p>
+      <h2>From star to host</h2>
+      <div class="steps3">
+        <div><h3>Borrow</h3><b>The first 4–6 weeks</b><p>Most posts go out as collabs with @iyadhbenmrad, posted from @iyadh_explores so the brand keeps the insights. His audience comes over.</p></div>
+        <div><h3>Share</h3><b>When brand-only posts reach a third of collab reach, three weeks running</b><p>Iyadh for the big moments. Guests carry the rest.</p></div>
+        <div><h3>Own</h3><b>When brand posts reach half of collab reach, and most DMs found us through the brand</b><p>Iyadh stays as host, and scouts the next spot first.</p></div>
+      </div>
+      <p class="note" style="margin-top:12px">A third and a half are starting points; we reset them together once the first month shows the real baseline. We move on the numbers, not on a date.</p>
+    </div>
+
+    <div class="sub">
+      <p class="kick">What the best already show</p>
+      <h2>Guests sell better than brands</h2>
+      <div class="proof">
+        <div><small>Lapoint · 199K</small><b>1,808</b><p>likes on a guest’s own post, co-authored with the camp. The camp’s own posts that month: 134 to 162.</p></div>
+        <div><small>Rapture · 77.7K</small><b>1 keyword</b><p>A carousel that ends on “DM us EL SALVADOR”. The same move as our Postcards from Algeria.</p></div>
+        <div><small>Yassine Chouk · Mahdia</small><b>2,471</b><p>followers, yet his reels reach 20K to 39K likes. A strong first line beats a big account.</p></div>
+      </div>
+      <p class="note" style="margin-top:12px">Public Instagram profiles, read 7 December 2026</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.posts{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.post{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:clamp(20px,3vw,40px);padding:clamp(28px,4vw,44px) 0;border-top:2px solid var(--ink)}
+.post:first-of-type{margin-top:28px}
+.post h3{font-size:clamp(28px,3vw,38px)}
+.post .meta{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.post p{margin:0 0 10px;font-size:15.5px}
+.post .cap{background:var(--bg);border-radius:10px;padding:12px 14px;font-size:15px;margin-top:6px}
+.post .cap b{display:block;font-size:13px;color:var(--goldtx)}
+.stripw{position:relative}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.strip button{flex:0 0 auto;width:clamp(200px,24vw,280px);padding:0;border:0;background:none;border-radius:6px;overflow:hidden;cursor:zoom-in;scroll-snap-align:start;box-shadow:0 10px 24px -16px rgba(0,0,0,.5)}
+.strip img{width:100%;height:auto}
+.sfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--mute);margin-top:4px}
+.arrows{display:flex;gap:8px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:none;cursor:pointer;font-size:18px}
+.arrows button:hover{background:var(--ink);color:var(--bg)}
+.stamp{width:180px;opacity:.85;margin-top:14px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .stamp{filter:invert(1)}}
+:root[data-theme=dark] .stamp{filter:invert(1)}
+@media (max-width:860px){.post{grid-template-columns:1fr}.strip button{width:min(64vw,260px)}}
+</style>
+<section class="posts band" id="posts">
+  <div class="wrap">
+    <p class="kick">Task 1 · Three posts, three jobs</p>
+    <h2>Introduce. Promote. Engage.</h2>
+    <p class="lede">Each carousel has one goal and ends on one next step. Swipe through them as they would appear in the feed, or tap a slide to see it full size.</p>
+
+    <article class="post">
+      <div>
+        <h3>A week with Iyadh Explores, and it went like</h3>
+        <div class="meta"><span class="pill">Introduce the brand</span><span class="pill ghost">Carousel · 8 slides · 3:4</span><span class="pill ghost">Tue 15 Dec</span></div>
+        <p>One day per slide, a photo on top and a clip below: from the Djurdjura snow to a Moroccan sunset. The cover is two friends laughing with their boards; then the frozen lake, the canyon, breakfast, the hike, the campfire in the sea cave, the whole group and the sunset. Every day shows people, not just places.</p>
+        <p class="note">This is an approximate version that sets the base. The bottom halves get clips from Iyadh’s archive, so the final slides will change with the videos available.</p>
+        <div class="cap"><b>Ends on</b>Tag who you’d bring.</div>
+      </div>
+      <div class="stripw">
+        <div class="strip" id="s1"></div>
+        <div class="sfoot"><span>8 slides</span><div class="arrows"><button type="button" data-s="s1" data-d="-1" aria-label="Previous slide">←</button><button type="button" data-s="s1" data-d="1" aria-label="Next slide">→</button></div></div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div>
+        <h3>Postcards from Algeria</h3>
+        <div class="meta"><span class="pill">Promote a trip</span><span class="pill ghost">Carousel · 7 slides · 4:5</span><span class="pill ghost">Thu 17 Dec</span></div>
+        <p>Six postcards from Djurdjura, each with its place and altitude written by hand, from Lalla Khedidja at 2,308 m to a night above the clouds. The back of the card carries the trip and one keyword.</p>
+        <p>Every comment gets the full plan by DM within the hour: programme, what’s included, gear and how to book. The stamp and the handwriting make it a series: Postcards from Morocco, Indonesia and the next ones use the same template.</p>
+        <div class="cap"><b>Ends on</b>Comment ALGERIA for the next departure.</div>
+        <img class="stamp" src="img/stamp.png" alt="The Algeria stamp and Tunis to Djurdjura postmark used on the postcards" width="600" height="405" loading="lazy">
+      </div>
+      <div class="stripw">
+        <div class="strip" id="s2"></div>
+        <div class="sfoot"><span>7 slides</span><div class="arrows"><button type="button" data-s="s2" data-d="-1" aria-label="Previous slide">←</button><button type="button" data-s="s2" data-d="1" aria-label="Next slide">→</button></div></div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div>
+        <h3>Feels of Iyadh Explores</h3>
+        <div class="meta"><span class="pill">Engage + new followers</span><span class="pill ghost">Carousel · 13 slides · 4:5</span><span class="pill ghost">Sat 19 Dec</span></div>
+        <p>Nine “Sometimes a…” moments, a mood, a memory, a place, an adventure, a wave, a celebration, a first time, a silence, a detour, then the same answer four times: always the people. Inspired by Rapture’s “Sorry…” reveal and a home-video travel vlog.</p>
+        <p>People answer with their own word and tag who they’d bring. The tags are the number to watch: each one puts the post in front of someone new.</p>
+        <div class="cap"><b>Caption</b>Finish the sentence: sometimes a ___.</div>
+      </div>
+      <div class="stripw">
+        <div class="strip" id="s3"></div>
+        <div class="sfoot"><span>13 slides</span><div class="arrows"><button type="button" data-s="s3" data-d="-1" aria-label="Previous slide">←</button><button type="button" data-s="s3" data-d="1" aria-label="Next slide">→</button></div></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.sgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr);gap:clamp(24px,4vw,56px);align-items:start}
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,24px)}
+.phones figure{margin:0}
+.phones button{padding:0;border:0;background:none;cursor:zoom-in;width:100%}
+.phones img{width:100%;height:auto}
+.phones figcaption{padding:10px 4px 0}
+.phones figcaption b{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(20px,2vw,24px);display:block;line-height:1.1}
+.phones figcaption span{font-size:15px;color:var(--mute);display:block;margin-top:4px}
+.hl{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0 8px}
+.hl div{display:flex;flex-direction:column;align-items:center;gap:6px;width:72px;font-size:13px;text-align:center}
+.hl i{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px;line-height:1.1;background:var(--gold);color:var(--deep);box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--gold)}
+.hl i.o{background:var(--card);color:var(--ink);box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--line)}
+.tools{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+@media (max-width:860px){.sgrid{grid-template-columns:1fr}}
+@media (max-width:520px){.phones{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.phones figure{scroll-snap-align:start}}
+</style>
+<section class="band" id="stories">
+  <div class="wrap sgrid">
+    <div>
+      <p class="kick">Task 2 · Stories</p>
+      <h2>Three stories, one trip</h2>
+      <p class="lede">Morocco Surf Camp, 15 January. Each story has one job, and one Instagram tool to do it. They go out on Friday 18 December, with the bam bam reel.</p>
+      <ul class="tools" aria-label="Instagram tools used">
+        <li class="pill ghost">Poll</li><li class="pill ghost">Emoji slider</li><li class="pill ghost">@mention</li><li class="pill ghost">Countdown</li><li class="pill ghost">Link sticker</li><li class="pill ghost">Reply → DM</li><li class="pill ghost">Highlights</li>
+      </ul>
+      <p style="margin:22px 0 0;font-weight:800">After 24 hours, they live in highlights</p>
+      <div class="hl" aria-label="Highlights on the profile">
+        <div><i>FAQ</i>Day one</div><div><i>Past trips</i>Day one</div><div><i class="o">Morocco</i>15 Jan</div><div><i class="o">+</i>Next trip</div>
+      </div>
+      <p style="margin:0;font-size:15px;color:var(--mute)">FAQ and Past trips go up on day one, then every day’s stories land in a highlight and every trip opens its own, so the profile grows day after day, trip after trip. A fourth story, “POV: Your January in Taghazout”, is ready as another opener.</p>
+    </div>
+    <div class="phones">
+      <figure><button type="button" data-full="img/story1.webp" aria-label="Open story 1 full size"><img src="img/story1.webp" alt="Story 1 in an iPhone: a surfer walking to the sea, You in January? Totally possible" width="760" height="1470" loading="lazy"></button><figcaption><b>1 · Grab attention</b><span>Poll sticker: Tunis 🥶 or Taghazout 🌊?</span></figcaption></figure>
+      <figure><button type="button" data-full="img/story2.webp" aria-label="Open story 2 full size"><img src="img/story2.webp" alt="Story 2 in an iPhone: a beginner cheering in the waves, POV: That first surf feeling" width="760" height="1470" loading="lazy"></button><figcaption><b>2 · Make them want it</b><span>Emoji slider 🏄 and an @mention of the guest</span></figcaption></figure>
+      <figure><button type="button" data-full="img/story3.webp" aria-label="Open story 3 full size"><img src="img/story3.webp" alt="Story 3 in an iPhone: the group walking through Taghazout, Quick reminder: book your trip now" width="760" height="1470" loading="lazy"></button><figcaption><b>3 · Get in touch</b><span>Countdown to 15 January, a link sticker to the camp page, and “reply SURF”</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.vgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);margin-top:28px}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.4vw,28px)}
+.vcard h3{font-size:clamp(26px,2.8vw,34px)}
+.vcard .meta{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 16px}
+.beats{display:grid;gap:0;border-left:3px solid var(--gold);margin:0;padding:0;list-style:none}
+.beats li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;padding:8px 0 8px 14px}
+.beats time{font-weight:800;font-size:14px;white-space:nowrap;color:var(--goldtx)}
+.beats span{font-size:15px}
+.beat9{display:flex;height:64px;border-radius:8px;overflow:hidden;margin:4px 0 8px;font-size:12px;font-weight:700}
+.beat9 div{display:grid;place-items:center;text-align:center;padding:2px;line-height:1.15;border-right:2px solid var(--card);background:color-mix(in srgb,var(--gold) 30%,var(--card))}
+.beat9 div:first-child{background:var(--gold);color:var(--deep)}
+.scale{display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}
+.vcard ul.dots{margin:14px 0 0;padding-left:20px;font-size:15px;color:var(--mute)}
+.trends{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px}
+.trends div{border-top:3px solid var(--ink);padding-top:10px}
+.trends b{display:block;font-size:17px;line-height:1.3}
+.trends p{margin:6px 0 8px;font-size:15px;color:var(--mute)}
+@media (max-width:900px){.vgrid{grid-template-columns:1fr}.trends{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.trends{grid-template-columns:1fr}.beat9{font-size:10px}}
+</style>
+<section class="band dark" id="videos">
+  <div class="wrap">
+    <p class="kick">Task 3 · Videos</p>
+    <h2>Two videos made by us, then the trends</h2>
+    <p class="lede">No editing needed from me: each concept comes with its hook, what it shows and its goal, ready for the video editor.</p>
+    <div class="vgrid">
+      <article class="vcard">
+        <h3>Aslema: Iyadh says we’re back</h3>
+        <div class="meta"><span class="pill">Awareness + follows</span><span class="pill ghost">About 30 s · loops</span><span class="pill ghost">Mon 14 Dec</span></div>
+        <ol class="beats">
+          <li><time>0–3 s</time><span><b>Hook.</b> Iyadh walks toward the lens into a close-up, moving from the first frame: “Aslema, haw kifeh tnajem tbadel hyetek… wala presque.”</span></li>
+          <li><time>3–8 s</time><span><b>Who.</b> In his own words: who he is, why he started, and that @iyadh_explores is back.</span></li>
+          <li><time>8–26 s</time><span><b>What we do.</b> Clips from almost every trip: surf, snow, summits, the canyon, the campfire, the group.</span></li>
+          <li><time>Last 2 s</time><span><b>Loop.</b> The same frame as the start: “Tabaani, khater…” runs straight back into “Aslema, haw kifeh tnajem tbadel hyetek”.</span></li>
+        </ol>
+        <ul class="dots"><li>Filmed before he leaves for Djurdjura on the 13th</li><li>Subtitles in the same words, no end card, posted as a collab</li></ul>
+      </article>
+      <article class="vcard">
+        <h3>Bam bam: Morocco in 9 seconds</h3>
+        <div class="meta"><span class="pill">Bookings</span><span class="pill ghost">About 9 s · trending audio</span><span class="pill ghost">Fri 18 Dec</span></div>
+        <div class="beat9" aria-label="Seven clips over nine seconds">
+          <div style="flex:2">Friends laughing to camera</div><div style="flex:1">Wave</div><div style="flex:1">4x4</div><div style="flex:1">Canyon</div><div style="flex:1">Breakfast</div><div style="flex:1.5">Sunset skate</div><div style="flex:1.5">The group</div>
+        </div>
+        <div class="scale"><span>0 s</span><span>9 s</span></div>
+        <ul class="dots"><li>One clip per beat; the audio sets the exact cuts</li><li>Filmed sideways like a home video, with bands above and below, the way the trend uses it</li><li>One line on screen: Morocco, 15 January. Caption: comment SURF for the plan</li><li><a href="https://www.instagram.com/reels/audio/29562474676722323/">The audio on Instagram</a></li></ul>
+      </article>
+    </div>
+    <div class="trends">
+      <div><b>“I feel like I haven’t done much this year”</b><p>Then the year, month by month: Algerian snow, Morocco twice, Djurdjura again. From the archive.</p><span class="pill">Awareness · Wed 16 Dec</span></div>
+      <div><b>Every group trip has…</b><p>The one with three bags, the photographer, the one who’s always late. Made to be tagged. Filmed in Djurdjura this week.</p><span class="pill">Reach · Sun 20 Dec</span></div>
+      <div><b>5 stages of your first surf lesson</b><p>Hyped, the wetsuit fight, a wipeout, another wipeout… then standing up.</p><span class="pill">Registrations · after Morocco</span></div>
+      <div><b>Wait, let me wipe the lens</b><p>A grey Tunis morning, a wipe of the lens, a Taghazout sunset.</p><span class="pill">Promotion · January</span></div>
+    </div>
+    <p class="note" style="margin-top:18px">Kept in reserve from the archive: It was never about me, Day 1 vs Day 5, and The group chat before vs after. Filmed on a phone, Osmo or GoPro: keep the format, swap the sound.</p>
+  </div>
+</section>
+
+<style>
+.whead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:end}
+.coming{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.coming div{border-radius:10px;padding:12px 14px;background:var(--card);border:1px solid var(--line)}
+.coming b{display:block;font-family:var(--display);font-weight:400;font-size:22px;text-transform:uppercase;line-height:1.1}
+.coming span{font-size:14px;color:var(--mute)}
+.coming .now{background:var(--deep);color:#F1EADF;border-color:var(--deep)}
+.coming .now span{color:#B9C3C1}
+.days{list-style:none;margin:30px 0 0;padding:0;border-top:2px solid var(--ink)}
+.day{display:grid;grid-template-columns:118px minmax(0,1.25fr) minmax(0,1fr) minmax(0,.7fr);gap:clamp(12px,2vw,28px);padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
+.day .d{font-family:var(--display);text-transform:uppercase;line-height:.95}
+.day .d b{display:block;font-weight:400;font-size:clamp(44px,5vw,60px)}
+.day .d span{font-size:18px;color:var(--goldtx)}
+.day h4{margin:0 0 4px;font-size:18px;line-height:1.3}
+.day .k{font-size:12px;font-weight:800;color:var(--mute);display:block;margin-bottom:4px}
+.day p{margin:0;font-size:15px}
+.day .m{font-size:14px;color:var(--mute);margin-top:6px}
+.day.first{background:linear-gradient(90deg,color-mix(in srgb,var(--gold) 26%,transparent),transparent 70%)}
+.after{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.after img{border-radius:12px;width:100%;height:100%;max-height:300px;object-fit:cover}
+@media (max-width:900px){.whead{grid-template-columns:1fr}.day{grid-template-columns:88px minmax(0,1fr)}.day .st,.day .g{grid-column:2}.after{grid-template-columns:1fr}}
+@media (max-width:420px){.coming{grid-template-columns:1fr}.day{grid-template-columns:70px minmax(0,1fr)}.day .d b{font-size:40px}}
+</style>
+<section class="band" id="week">
+  <div class="wrap">
+    <div class="whead">
+      <div>
+        <p class="kick">Task 4 · The launch week, 14–21 December</p>
+        <h2>Back on Monday, then one piece a day</h2>
+        <p class="lede">Iyadh opens the week with Aslema. A reel or a post every day after that, and stories every day, following what’s coming: the group is in Djurdjura until Thursday, Morocco is four weeks out, Metlaoui three.</p>
+      </div>
+      <div class="coming" aria-label="What’s coming">
+        <div class="now"><b>Djurdjura</b><span>13–17 Dec · live all week</span></div>
+        <div><b>Metlaoui</b><span>8 Jan · announced Mon 21</span></div>
+        <div><b>Morocco</b><span>15 Jan · pushed Fri 18</span></div>
+      </div>
+    </div>
+    <ol class="days" id="days"></ol>
+    <div class="after">
+      <img src="img/lake.jpg" alt="The Djurdjura group standing on a frozen lake under snowy peaks" width="1400" height="933" loading="lazy">
+      <div>
+        <p style="margin:0 0 10px;font-weight:800">The rules of the week</p>
+        <ul style="margin:0;padding-left:20px;font-size:15.5px;color:var(--mute)">
+          <li>Every day has at least one story, and every story lands in a highlight</li>
+          <li>Posts 1 to 3 and Aslema go out as collabs with @iyadhbenmrad</li>
+          <li>Reels and posts take turns, so no format hides another</li>
+          <li>Every keyword (ALGERIA, SURF, METLAOUI) gets a DM reply within the hour and a line in the inquiry log</li>
+          <li>Next: 12 days of adventure in stories until 1 January, Wrapped 2026 if the numbers come in, and Morocco’s last places from 5 January</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.dmgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px;max-width:560px;justify-self:end;width:100%}
+.chat .who{display:flex;align-items:center;gap:10px;padding:4px 4px 12px;border-bottom:1px solid var(--line);margin-bottom:12px;font-weight:800;font-size:15px}
+.chat .who i{width:36px;height:36px;border-radius:50%;background:var(--gold);color:var(--deep);display:grid;place-items:center;font-style:normal;font-family:var(--display);font-size:15px}
+.msg{max-width:84%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.5;margin:0 0 8px}
+.msg.in{background:color-mix(in srgb,var(--ink) 8%,var(--card));border-bottom-left-radius:6px}
+.msg.out{margin-left:auto;background:#3B5BDB;color:#fff;border-bottom-right-radius:6px}
+.msg.out p{margin:0 0 8px}.msg.out p:last-child{margin:0}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.vals div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.vals b{display:block}
+.vals span{font-size:14.5px;color:var(--mute)}
+@media (max-width:860px){.dmgrid{grid-template-columns:1fr}.chat{justify-self:stretch;max-width:none}}
+@media (max-width:420px){.vals{grid-template-columns:1fr}.msg{max-width:92%}}
+</style>
+<section class="band" id="dms" style="border-top:1px solid var(--line)">
+  <div class="wrap dmgrid">
+    <div>
+      <p class="kick">Task 5 · Community management</p>
+      <h2>Answer the doubt, not the price</h2>
+      <p class="lede">Reply in under an hour. Value, not a discount. End on a question. No answer after 24 hours: a 20-second clip from the last camp and one review.</p>
+      <div class="vals">
+        <div><b>Authenticity</b><span>Real photos, real prices, honest about what’s hard.</span></div>
+        <div><b>Empathy &amp; Joy</b><span>Answer the doubt behind the question, and sound glad to help.</span></div>
+        <div><b>Inclusivity</b><span>Assume nothing about anyone’s fitness, budget or experience.</span></div>
+        <div><b>Intention</b><span>Every chat ends with a next step and a date to follow up.</span></div>
+      </div>
+      <p style="font-size:15px;margin:14px 0 0;color:var(--ink)"><b>One question, one answer.</b> Each question gets its own message, and sometimes a voice note, so the person feels they’re talking to someone real. That’s how trust starts.</p><p style="font-size:15px;margin:10px 0 0;color:var(--mute)">No scripts. After every chat: log who, which trip, which stage and the next follow-up, and ask how they found us.</p>
+    </div>
+    <div class="chat" aria-label="The DM and the reply">
+      <div class="who"><i>IE</i>iyadh_explores</div>
+      <p class="msg in">Hey! I’m interested in joining your next surf camp, but I’m not sure if it’s worth the price. Can you tell me more?</p>
+      <div class="msg out">
+        <p>Aslema! 👋 Fair question, here’s exactly what the 690€ covers:</p>
+        <p>🏄 5 coached sessions with Iyadh + local instructors, board &amp; wetsuit included<br>🏠 Surf house stay in Taghazout<br>🍳 Breakfast &amp; lunch every day + 6 dinners<br>🏜️ Sandboarding in Timlalin + a day in Paradise Valley<br>📸 Photos &amp; videos of you surfing</p>
+        <p>Once you land, everything’s handled, you just surf. Flights are separate; I can share good options from Tunis.</p>
+      </div>
+      <div class="msg out" style="display:flex;align-items:center;gap:10px"><span aria-hidden="true" style="font-size:18px">▶</span><span style="flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.55)"></span><span>0:24 · voice note</span></div>
+      <div class="msg out">
+        <p>Ever surfed before? If not, perfect: the camp is built for beginners 🤙 Want the full programme and how to book? Places are limited 😉</p>
+      </div>
+      <p class="note" style="margin:8px 4px 0">Price and inclusions from the Morocco Surf Camp page on iyadhexplores.com. To confirm with Iyadh: flights not included, and payment in two instalments. The voice note answers the doubt out loud, in Derja or French, whichever the person wrote in.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.plan div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.plan small{font-weight:800;color:var(--goldtx);font-size:14px}
+.plan h3{margin:4px 0 10px}
+.plan ul{margin:0;padding-left:18px;font-size:15px;color:var(--mute)}
+.big{font-family:var(--display);text-transform:uppercase;font-size:clamp(28px,3.4vw,40px);line-height:1.05;margin:28px 0 0}
+.big span{color:var(--goldtx)}
+.stages{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+.stages th{text-align:left;font-size:13px;color:var(--mute);font-weight:800;padding:8px 10px;border-bottom:2px solid var(--ink)}
+.stages td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.stages td:first-child{font-weight:800;white-space:nowrap}
+.mhead{margin-top:clamp(40px,6vw,64px)}
+@media (max-width:860px){.plan{grid-template-columns:1fr}}
+@media (max-width:600px){.stages thead{display:none}.stages tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stages td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;border:0;padding:3px 0}.stages td::before{content:attr(data-l);font-size:13px;font-weight:800;color:var(--mute)}.stages td:first-child{white-space:normal}}
+</style>
+<section class="band" id="plan" style="background:var(--card);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <p class="kick">Task 6 · The next three months</p>
+    <h2>Set the base, fill the trips, grow the squad</h2>
+    <div class="plan">
+      <div><small>December</small><h3>Set the base</h3><ul><li>The account is back with Aslema and three collab posts</li><li>Highlights per trip, FAQ and Past trips</li><li>DM keywords and a log of every inquiry</li></ul></div>
+      <div><small>January</small><h3>Fill the trips</h3><ul><li>A funnel per departure: teaser, proof, price, last places</li><li>Metlaoui (8 Jan) and Morocco Surf Camp (15 Jan)</li><li>2 to 3 reels a week</li></ul></div>
+      <div><small>February</small><h3>Grow the squad</h3><ul><li>Guest collabs and post-trip interviews</li><li>A weekly POV series from the trips</li><li>Brand posts that stand on their own</li></ul></div>
+    </div>
+    <p class="big">The number that matters: <span>bookings per departure.</span></p>
+    <p style="margin:8px 0 0;color:var(--mute)">Priority order: conversion first, then proof, then community.</p>
+
+    <div class="mhead">
+      <h3 style="font-size:clamp(26px,3vw,36px)">If a post flops, we know where it broke</h3>
+      <p style="margin:8px 0 0;color:var(--mute);font-size:15px">Read 24 to 72 hours after posting. Go down the stages: the first number that’s off is where it broke, and its fix is already decided.</p>
+      <div style="overflow-x:auto">
+        <table class="stages">
+          <thead><tr><th>Stage</th><th>Check in Insights</th><th>If it’s low</th></tr></thead>
+          <tbody id="stages"></tbody>
+        </table>
+      </div>
+      <p class="note" style="margin-top:10px">A hit gets reposted a month later with one or two changes. Skip rate and the retention graph are in Instagram’s reel insights; DMs we log ourselves.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 18px}
+.chip{min-height:44px;border:1.5px solid var(--line);background:none;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:700;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.board li{border-radius:12px;padding:16px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.board li.in{background:color-mix(in srgb,var(--gold) 22%,var(--card));border-color:color-mix(in srgb,var(--gold) 60%,var(--line))}
+.board li[hidden]{display:none}
+.board b{font-size:16.5px;line-height:1.3}
+.board span{font-size:14.5px;color:var(--mute)}
+.board small{font-size:12px;font-weight:800;color:var(--goldtx)}
+.board a{font-size:14px;font-weight:700;color:var(--goldtx)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;background:color-mix(in srgb,var(--gold) 40%,var(--card));border:1px solid var(--gold)}
+.legend i.w{background:var(--card);border-color:var(--line)}
+.insp{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14.5px}
+.insp a{font-weight:700}
+</style>
+<section class="band" id="ideas">
+  <div class="wrap">
+    <p class="kick">Idea board</p>
+    <h2>Formats people already share, in our version</h2>
+    <p class="lede">Proven on Instagram and TikTok right now. The highlighted ones are already in this plan; the rest are next to try, once the archive and the new trips give us the footage.</p>
+    <div class="chips" role="group" aria-label="Filter ideas">
+      <button type="button" class="chip" data-f="all" aria-pressed="true">All</button><button type="button" class="chip" data-f="reel" aria-pressed="false">Reels &amp; TikToks</button><button type="button" class="chip" data-f="post" aria-pressed="false">Carousels &amp; posts</button><button type="button" class="chip" data-f="com" aria-pressed="false">December &amp; community</button>
+    </div>
+    <div class="legend"><span><i></i>In this plan</span><span><i class="w"></i>Next to try</span></div>
+    <ul class="board" id="board" style="margin-top:14px"></ul>
+    <div class="insp"><b>Inspiration:</b><a href="https://www.instagram.com/p/DgEaP2En8Vp/">Lapoint, a week</a><a href="https://www.instagram.com/p/DfXBdPpGkZo/">Rapture, “Sorry…”</a><a href="https://www.instagram.com/p/DfkxmGvJNRP/">Home-video vlog</a><a href="https://www.instagram.com/p/DcZFNVMFwwy/">Abdou Chtioui, Haouaria</a><span>Accounts: lapointcamps, rapturecamps, amigossurfcamps, bonheur.voyages, chuckyassine</span></div>
+  </div>
+</section>
+
+<style>
+.qband{background:var(--deep);color:#F1EADF;--ink:#F1EADF;--mute:#B9C3C1;--line:#2A3B42;--card:#14242B;--goldtx:#F4B63F}
+.qtop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:end}
+.qtop img{border-radius:14px;width:100%;max-height:300px;object-fit:cover}
+.qbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:26px 0 8px}
+.qbar button{min-height:44px;border-radius:999px;border:1.5px solid #F1EADF;background:none;padding:8px 18px;font-weight:800;cursor:pointer}
+.qbar button.p{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.qbar output{font-size:14px;color:#B9C3C1}
+.qgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px);margin-top:10px}
+.qgrid h3{color:var(--gold);margin:0 0 8px;font-size:24px}
+.qgrid ul{list-style:none;margin:0;padding:0}
+.qgrid label{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid #2A3B42;cursor:pointer;font-size:15.5px;line-height:1.45}
+.qgrid input{width:22px;height:22px;margin:2px 0 0;accent-color:#F4B63F}
+.qgrid input:checked+span{text-decoration:line-through;color:#8D9896}
+@media (max-width:860px){.qtop,.qgrid{grid-template-columns:1fr}}
+</style>
+<section class="qband band" id="questions">
+  <div class="wrap">
+    <div class="qtop">
+      <div>
+        <p class="kick">Before anything ships</p>
+        <h2>A call to hear Iyadh’s vision</h2>
+        <p class="lede">Everything above waits on these answers. Tick them off during the call, or copy the list to send ahead.</p>
+      </div>
+      <img src="img/briefing.jpg" alt="An evening briefing with the group at the surf house" width="1600" height="1067" loading="lazy">
+    </div>
+    <div class="qbar"><button type="button" class="p" id="qcopy">Copy the questions</button><button type="button" id="qreset">Clear ticks</button><output id="qcount" aria-live="polite"></output></div>
+    <div class="qgrid" id="qgrid"></div>
+  </div>
+</section>
+
+<style>
+.askg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:start}
+.need{list-style:none;margin:18px 0 0;padding:0;counter-reset:n}
+.need li{padding:12px 0 12px 44px;border-bottom:1px solid var(--line);position:relative;font-size:16.5px}
+.need li::before{counter-increment:n;content:counter(n);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--deep);display:grid;place-items:center;font-weight:800;font-size:14px}
+.judge{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.judge h3{margin:4px 0 4px;font-size:clamp(24px,2.6vw,30px);overflow-wrap:anywhere}
+@media (max-width:860px){.askg{grid-template-columns:1fr}}
+</style>
+<section class="band" id="ask">
+  <div class="wrap askg">
+    <div>
+      <p class="kick">The ask</p>
+      <h2>Give me one month</h2>
+      <ul class="need">
+        <li>Access to @iyadh_explores through Meta Business Suite</li>
+        <li>The archive, sorted by trip, as original files, video included</li>
+        <li>Insights screenshots from @iyadhbenmrad</li>
+        <li>Trip dates, prices and programmes</li>
+        <li>Past guests happy to be featured</li>
+        <li>One person who approves posts, fast</li>
+      </ul>
+    </div>
+    <div class="judge">
+      <p class="kick">How we judge it at day 30</p>
+      <h3>Follows on @iyadh_explores</h3>
+      <h3>DMs per post</h3>
+      <h3>Bookings per departure</h3>
+      <p style="margin:12px 0 0;color:var(--mute);font-size:15px">Targets set together once week 1 shows the baseline.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.me{position:relative;color:#fff;background:var(--deep);overflow:hidden}
+.me>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.me::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,26,31,.92) 0%,rgba(14,26,31,.7) 55%,rgba(14,26,31,.25) 100%)}
+.me .wrap{position:relative;z-index:2;padding-top:clamp(64px,10vw,140px);padding-bottom:clamp(40px,6vw,72px)}
+.me h2{font-size:clamp(44px,7vw,96px);max-width:12ch}
+.me ul{list-style:none;margin:24px 0 0;padding:0;max-width:60ch;font-size:clamp(16px,1.7vw,19px)}
+.me li{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.contact a{min-height:44px;display:inline-flex;align-items:center;padding:8px 18px;border-radius:999px;border:1.5px solid #fff;font-weight:800;text-decoration:none;font-size:15px}
+.contact a.p{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.foot{font-size:13px;color:#C9D1CF;margin-top:28px;max-width:80ch}
+.contact a{flex:none}
+@media (max-width:760px){.me::after{background:rgba(14,26,31,.8)}}
+</style>
+<section class="me" id="me">
+  <img src="img/cheer.jpg" alt="A surf camp group cheering together on the beach" width="1800" height="1200" loading="lazy">
+  <div class="wrap">
+    <p class="kick" style="color:var(--gold)">Why me</p>
+    <h2>Yalla, let’s fill the next departure.</h2>
+    <ul>
+      <li>I run Lions Club Phoenix Sud’s Instagram, TikTok and content team.</li>
+      <li>I led Koffet Romdhane 2025: 1,000+ families, from Sousse to Béja.</li>
+      <li>I design the visual identity and social media of Al Wasl, in Lyon.</li>
+    </ul>
+    <div class="contact">
+      <a class="p" href="https://www.linkedin.com/in/louayzaidi">LinkedIn · louayzaidi</a>
+      <a href="https://www.instagram.com/ellouworkz/">Instagram · @ellouworkz</a>
+      <a href="https://louayzaidi.github.io/">Portfolio</a>
+      <a href="mailto:louayzaidi11@gmail.com">louayzaidi11@gmail.com</a>
+    </div>
+    <p class="foot">Louay Zaidi · WhatsApp +216 90 146 660. Photos from the Iyadh Explores archive, some by papluz. Posts and stories designed by Louay for this test. Video clips and trip details depend on the call with Iyadh.</p>
+  </div>
+</section>
+
+<style>
+.lb{position:fixed;inset:0;background:rgba(8,12,14,.94);display:none;align-items:center;justify-content:center;padding:24px 16px;z-index:50}
+.lb.open{display:flex}
+.lb img{max-height:100%;max-width:100%;object-fit:contain;border-radius:6px}
+.lb button{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#0E1A1F;font-size:22px;cursor:pointer}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image preview"><button type="button" id="lbx" aria-label="Close preview">×</button><img id="lbi" alt=""></div>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+// brand line in three languages (Derja to be checked by Louay and Iyadh)
+const LINES = {
+  en: [["Sometimes a mood.","Sometimes a place.","Sometimes an adventure."],"Always the people.","Check in for a week. Feel home by day two."],
+  fr: [["Parfois une humeur.","Parfois un lieu.","Parfois une aventure."],"Toujours les gens.","Une semaine avec nous. Chez toi dès le deuxième jour."],
+  dz: [["Sa3at mood.","Sa3at blasa.","Sa3at aventure."],"Dima l3bed.","Jem3a m3ana, w mel nhar ethani t7ess rou7ek fi darek."]
+};
+const setLine = l => {
+  const L = LINES[l];
+  $("#bline").innerHTML = L[0].map(t => "<span>" + esc(t) + "</span>").join("") + "<strong>" + esc(L[1]) + "</strong>";
+  $("#bpromise").textContent = L[2];
+  document.querySelectorAll(".langs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === l ? "true" : "false"));
+};
+document.querySelectorAll(".langs button").forEach(b => b.addEventListener("click", () => setLine(b.dataset.l)));
+
+// carousels
+const SL = {s1: ["p1", 8, 900, 1200], s2: ["p2", 7, 900, 1125], s3: ["p3", 13, 900, 1125]};
+for (const id in SL) {
+  const [p, n, w, h] = SL[id];
+  $("#" + id).innerHTML = Array.from({length: n}, (_, i) =>
+    `<button type="button" data-full="img/${p}-${i + 1}.jpg" aria-label="Open slide ${i + 1} full size"><img src="img/${p}-${i + 1}.jpg" alt="Slide ${i + 1}" width="${w}" height="${h}" loading="lazy"></button>`).join("");
+}
+document.querySelectorAll(".arrows button").forEach(b => b.addEventListener("click", () => {
+  const s = $("#" + b.dataset.s), step = s.firstElementChild.getBoundingClientRect().width + 10;
+  s.scrollBy({left: step * Number(b.dataset.d), behavior: "smooth"});
+}));
+
+// the week
+const DAYS = [
+  ["Mon", "14", "Reel · Aslema: Iyadh says we’re back", "Collab with @iyadhbenmrad. Iyadh to camera, filmed before he leaves, plus clips of every trip.", "Iyadh reshares it on his account: “we’re back, follow @iyadh_explores”. The FAQ and Past trips highlights go up. Djurdjura, day 2, live.", "Follows", 1],
+  ["Tue", "15", "Post 1 · A week with Iyadh Explores", "Carousel, collab. The eight-slide week with archive clips in the bottom halves.", "Djurdjura live on the Osmo, with a poll: snow or sea?", "Introduce the brand"],
+  ["Wed", "16", "Reel · “I feel like I haven’t done much this year”", "Trend. One archive clip per month of 2026.", "Djurdjura live, with a question box: ask us anything about our trips. The answers feed the FAQ highlight.", "Reach"],
+  ["Thu", "17", "Post 2 · Postcards from Algeria", "Carousel, collab, as the group comes home. Comment ALGERIA for the next departure.", "Guests’ own stories reshared with an @mention, then saved to the Djurdjura highlight.", "Waitlist + engagement"],
+  ["Fri", "18", "Reel · Bam bam: Morocco in 9 seconds", "Trending audio over past Morocco camps, filmed sideways. Comment SURF.", "The Morocco sequence: poll, emoji slider, then countdown, link sticker and “reply SURF”. Saved to the Morocco highlight.", "Bookings"],
+  ["Sat", "19", "Post 3 · Feels of Iyadh Explores", "Carousel, collab. Caption: finish the sentence, sometimes a ___.", "The best answers reshared, and an Add Yours sticker: your trip in one photo.", "Engagement + new followers"],
+  ["Sun", "20", "Reel · Every group trip has…", "Trend, filmed in Djurdjura this week: the one with three bags, the photographer, the late one.", "“Tag yourself”, and behind the scenes from Djurdjura.", "Reach"],
+  ["Mon", "21", "Post · Next departure: Metlaoui, 8 January", "Date, price and what’s included, on the desert photos. Comment METLAOUI.", "Metlaoui hook, proof and action, and day 1 of 12 days of adventure until 2027.", "Bookings"]
+];
+$("#days").innerHTML = DAYS.map(d => `<li class="day${d[6] ? " first" : ""}">
+  <div class="d"><b>${esc(d[1])}</b><span>${esc(d[0])} · Dec</span></div>
+  <div><span class="k">Feed</span><h4>${esc(d[2])}</h4><p class="m">${esc(d[3])}</p></div>
+  <div class="st"><span class="k">Stories</span><p>${esc(d[4])}</p></div>
+  <div class="g"><span class="k">Goal</span><span class="pill">${esc(d[5])}</span></div>
+</li>`).join("");
+
+// stages
+const ST = [["Reach","Views, % from non-followers","Test new hooks as trial reels"],["First 3 s","Skip rate","Open on the best shot, the question on screen"],["Middle","Retention graph","Cut the build-up"],["End","Average watch time","Tease the payoff early"],["Sends","Shares per reach","Show price, dates and the group"],["Saves","Saves","Add cost, route and what to pack"],["Profile","Visits that become follows","Pin the next trip, fix the bio"],["Bookings","DMs logged, trips booked","Reply the same day, follow up"]];
+$("#stages").innerHTML = ST.map(r => `<tr><td data-l="Stage">${esc(r[0])}</td><td data-l="Check">${esc(r[1])}</td><td data-l="If low">${esc(r[2])}</td></tr>`).join("");
+
+// idea board: [type, in plan, title, line, link]
+const IDEAS = [
+  ["reel",1,"Bam bam audio","Morocco in 9 seconds, home-video style."],
+  ["reel",1,"Aslema loop","Iyadh introduces the brand and ends where he started."],
+  ["reel",1,"“I feel like I haven’t done much this year”","Then the year, month by month."],
+  ["reel",1,"Every group trip has…","The one with three bags, the photographer, the late one. Made to be tagged."],
+  ["reel",1,"5 stages of your first surf lesson","Hyped, the wetsuit fight, a wipeout, another, then standing up."],
+  ["reel",1,"Wipe the lens","A grey Tunis morning, a wipe, a Taghazout sunset."],
+  ["reel",0,"Netflix documentary","Dramatic strings over small trip dramas, like the last biscuit at camp."],
+  ["reel",0,"Timestamp vlog","One camp day, the time on every clip, no voice-over."],
+  ["reel",0,"The sun is the same","Iyadh exploring alone years ago, leading full groups today."],
+  ["reel",0,"Iyadh to camera","One beginner question a week, shot on a phone, under 45 seconds."],
+  ["post",1,"A week with…","One day per slide, a photo and a clip.","https://www.instagram.com/p/DgEaP2En8Vp/"],
+  ["post",1,"Postcards from…","One place, written by hand, the keyword on the back of the card."],
+  ["post",1,"Sometimes a… / Always the people","A reveal, from Rapture’s “Sorry…”.","https://www.instagram.com/p/DfXBdPpGkZo/"],
+  ["post",0,"Split & swap","A place next to its people, with a square of each swapped in the middle.","https://www.instagram.com/p/DcZFNVMFwwy/"],
+  ["post",0,"Expectation vs reality","“Here’s me surfing in Morocco”, then the whitewater, then “Sorry…”"],
+  ["post",0,"Photo dump","One camp, unedited, in order."],
+  ["post",0,"One step per slide","Stand up on a board in 5 steps; what to pack for the snow."],
+  ["post",0,"Things you didn’t know about Djurdjura","Or Taghazout."],
+  ["post",0,"It’s cool to do both","Surf and snow, side by side."],
+  ["post",0,"Derja text posts","“Me: I’ll start the gym in January. Also me: books Djurdjura.”"],
+  ["com",1,"12 days of adventure","One tip, place or giveaway a day until 2027."],
+  ["com",0,"Iyadh Explores Wrapped 2026","The year in real numbers."],
+  ["com",0,"Trip photo contest","Guests share their best shot to win a place."],
+  ["com",0,"Guest reposts","Guests’ own photos under their names, as collabs."],
+  ["com",1,"Home-video look","Sideways clips, friends laughing to camera.","https://www.instagram.com/p/DfkxmGvJNRP/"]
+];
+const TYPE = {reel: "Reel", post: "Carousel or post", com: "December & community"};
+$("#board").innerHTML = IDEAS.map(i => `<li class="${i[1] ? "in" : ""}" data-t="${i[0]}"><small>${TYPE[i[0]]}</small><b>${esc(i[2])}</b><span>${esc(i[3])}</span>${i[4] ? `<a href="${esc(i[4])}">See the example ↗</a>` : ""}</li>`).join("");
+document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => {
+  document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === c ? "true" : "false"));
+  document.querySelectorAll("#board li").forEach(li => { li.hidden = !(c.dataset.f === "all" || li.dataset.t === c.dataset.f); });
+}));
+
+// questions
+const Q = [
+  ["His vision and role", [
+    "Where do you see Iyadh Explores in one year, and in three?",
+    "How visible do you want to be: star, host, or mostly behind the camera?",
+    "Are you up for the Aslema reel on camera, filmed before the 13th?",
+    "Tone: how much Derja, French and English, how much humour, and what’s off-limits?",
+    "Who books today, and what makes people hesitate?",
+    "The name, a logo, merch: where do you want the brand to go?",
+    "What does success look like for you at day 30?"]],
+  ["Trips and prices", [
+    "Djurdjura: the lake’s name for Post 2, and is there another Algeria departure for the ALGERIA keyword?",
+    "Metlaoui, 8 January: price, programme and places left.",
+    "Morocco, 15 January: the surf house, the programme and flights. Is 690€ still right?",
+    "Are flights excluded, and can people pay in two instalments?",
+    "The 2027 trips: dates, capacity and how people pay.",
+    "Anything planned around the Douz festival, 19–22 December?"]],
+  ["Content and archive", [
+    "The full archive by trip, in original quality, video included: Post 1’s clips and every reel need it.",
+    "The original of DSC08085.",
+    "Who films on the trips, and who owns the drone footage, the Indonesia trip included?",
+    "Which of your past videos did best?",
+    "Real 2026 numbers for a Wrapped: trips, travellers, summits.",
+    "Which past guests are happy to be featured and tagged?"]],
+  ["Account and workflow", [
+    "Access to @iyadh_explores through Meta Business Suite.",
+    "Creator or business account? Check the bam bam audio is available on it.",
+    "Insights screenshots from @iyadhbenmrad.",
+    "Who answers DMs and comments, and how fast?",
+    "Who approves posts, and is there a budget for ads?",
+    "What the editor and the video editor each own: on-screen text, covers, captions."]]
+];
+let ticks = {};
+try { ticks = JSON.parse(localStorage.getItem("ie-q") || "{}"); } catch (e) { ticks = {}; }
+$("#qgrid").innerHTML = Q.map((g, gi) => `<div><h3>${esc(g[0])}</h3><ul>${g[1].map((q, qi) => {
+  const id = "q" + gi + "-" + qi;
+  return `<li><label for="${id}"><input type="checkbox" id="${id}"${ticks[id] ? " checked" : ""}><span>${esc(q)}</span></label></li>`;
+}).join("")}</ul></div>`).join("");
+const total = Q.reduce((a, g) => a + g[1].length, 0);
+const count = () => { const n = document.querySelectorAll("#qgrid input:checked").length; $("#qcount").textContent = n + " of " + total + " answered"; };
+count();
+$("#qgrid").addEventListener("change", e => {
+  if (e.target.type !== "checkbox") return;
+  ticks[e.target.id] = e.target.checked;
+  try { localStorage.setItem("ie-q", JSON.stringify(ticks)); } catch (err) {}
+  count();
+});
+$("#qreset").addEventListener("click", () => {
+  ticks = {}; try { localStorage.removeItem("ie-q"); } catch (e) {}
+  document.querySelectorAll("#qgrid input").forEach(i => { i.checked = false; }); count();
+});
+$("#qcopy").addEventListener("click", async () => {
+  const txt = "Questions for Iyadh\n\n" + Q.map(g => g[0] + "\n" + g[1].map(q => "- " + q).join("\n")).join("\n\n");
+  const b = $("#qcopy");
+  try { await navigator.clipboard.writeText(txt); b.textContent = "Copied"; } catch (e) { b.textContent = "Copy didn’t work here"; }
+  setTimeout(() => { b.textContent = "Copy the questions"; }, 2000);
+});
+
+// lightbox
+const lb = $("#lb"), lbi = $("#lbi");
+let last = null;
+const openLb = (src, from) => { last = from; lbi.src = src; lb.classList.add("open"); $("#lbx").focus(); };
+const closeLb = () => { lb.classList.remove("open"); lbi.removeAttribute("src"); if (last) last.focus(); };
+document.addEventListener("click", e => { const b = e.target.closest("[data-full]"); if (b) openLb(b.dataset.full, b); });
+$("#lbx").addEventListener("click", closeLb);
+lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && lb.classList.contains("open")) closeLb();
+});
+}
+</script>
+</body>
+</html>

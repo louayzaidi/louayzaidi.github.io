@@ -16,13 +16,17 @@
   const io = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vu'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
   $$('.duo,.reveler').forEach(x => io.observe(x));
 
-  /* ---- Films : rien n'est chargé chez Facebook avant le clic ---- */
-  $$('.film[data-src] button').forEach(b => b.addEventListener('click', () => {
-    const box = b.closest('.film'), f = document.createElement('iframe');
-    f.src = box.dataset.src; f.title = $('span', b).textContent;
-    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
-    box.replaceChildren(f);
-  }));
+  /* ---- Films Facebook : rien n'est chargé avant l'accord, et l'accord se retire ---- */
+  $$('.film[data-src]').forEach(box => {
+    const lire = $('button', box), bas = box.nextElementSibling, retirer = $('button', bas);
+    const bascule = on => { lire.hidden = on; retirer.hidden = !on; $('p', bas).hidden = on; };
+    lire.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.title = 'Vidéo Facebook'; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+      f.src = box.dataset.src; box.append(f); bascule(true); f.focus();
+    });
+    retirer.addEventListener('click', () => { $('iframe', box).remove(); bascule(false); lire.focus(); });
+  });
 
   /* ---- Visionneuse (photos et affiches) ---- */
   const vues = $$('a[data-lb]');

@@ -187,6 +187,11 @@ section{padding-block:var(--air)}
 .film button:hover i{rotate:45deg}
 .film button:hover i::after{rotate:-45deg}
 .film button i::after{transition:rotate .5s}
+.film button[hidden]{display:none}
+.accord{margin-top:18px;min-height:52px}
+.accord p{max-width:62em;margin:0;color:var(--gris);font-size:16px;line-height:1.55}
+.accord .link{margin-left:10px;white-space:nowrap}
+.accord [hidden]{display:none}
 
 /* ---------- Mise en page ---------- */
 .deux{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,5.5vw,84px);align-items:start}
@@ -346,6 +351,52 @@ input:focus,select:focus,textarea:focus{border-color:var(--or);outline:3px solid
 address{font-style:normal}
 address .link{line-height:2.1}
 @media(max-width:560px){form .r{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- Mentions légales, confidentialité ---------- */
+.nc{white-space:nowrap}
+.tete.simple .duo{margin-bottom:0;--corps:clamp(70px,8vw,118px);--max:138px}
+.tete.simple .duo h1{margin:0}
+.tete.simple .duo i{background:var(--or-c)}
+.tete.simple .lead{margin-top:18px}
+.loi{display:grid;grid-template-columns:clamp(200px,24vw,310px) minmax(0,1fr);gap:clamp(10px,3vw,48px);border-top:2px solid var(--or);padding-block:clamp(24px,2.8vw,36px) clamp(34px,4.4vw,58px)}
+.loi h2{font-size:clamp(25px,2.3vw,30px);line-height:1.2}
+.loi>div{max-width:46em}
+.loi p{margin:0}
+.loi p + p,.loi table + p{margin-top:16px}
+.loi .link{text-underline-offset:4px;text-decoration-thickness:1px}
+.loi .points{margin:-10px 0 0}
+.loi .points li:first-child{border-top:0}
+.carte{margin:0;display:grid;gap:14px}
+.carte div{display:grid;grid-template-columns:clamp(150px,16vw,220px) minmax(0,1fr);gap:2px 24px}
+.carte dt{color:var(--gris)}
+.carte dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.carte .link{font-weight:500}
+mark{display:inline-block;background:#fff;color:var(--nuit);border:1.5px dashed var(--or);border-radius:4px;padding:2px 10px;font-weight:500}
+.donnees{width:100%;border-collapse:collapse;text-align:left;margin-top:-6px}
+.donnees thead th{color:var(--gris);font-weight:400;font-size:16px;padding:0 24px 10px 0}
+.donnees tbody tr{border-top:1px solid var(--trait)}
+.donnees tbody th,.donnees td{vertical-align:top;padding:16px 24px 18px 0;font-weight:400;width:33.3%}
+.donnees tbody th{font-weight:500}
+.donnees small{display:block;font:400 16px/1.5 var(--texte);color:var(--gris);margin-top:4px}
+.donnees tr>:last-child{padding-right:0}
+.maj{color:var(--gris);border-top:2px solid var(--or);padding-top:20px;margin:0}
+@media(max-width:820px){
+  .loi{grid-template-columns:minmax(0,1fr)}
+  .donnees{margin-top:6px}
+  .donnees thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .donnees,.donnees tbody,.donnees tr,.donnees tbody th,.donnees td{display:block;width:auto}
+  .donnees tbody tr{padding-block:16px 18px}
+  .donnees tbody tr:first-child{border-top:0;padding-top:0}
+  .donnees tbody th,.donnees td{padding:0}
+  .donnees td{margin-top:12px}
+  .donnees td::before{content:attr(data-l);display:block;color:var(--gris);font-size:15px}
+}
+@media(max-width:700px){
+  .tete.simple .duo{grid-template-columns:minmax(0,1fr);gap:clamp(22px,2.6vw,36px);--corps:92px;--max:112px}
+  .tete.simple .duo i{display:none}
+  .tete.simple .duo .am{order:-1}
+}
+@media(max-width:560px){.carte div{grid-template-columns:minmax(0,1fr)}.accord .btn{white-space:normal;padding-block:12px;min-height:0;line-height:1.25}}
 
 /* ---------- Pied de page ---------- */
 .pied{background:var(--nuit-3);color:var(--creme);text-align:center}

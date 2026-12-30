@@ -190,7 +190,7 @@ section{padding-block:var(--air)}
 .film button[hidden]{display:none}
 .accord{margin-top:18px;min-height:52px}
 .accord p{max-width:62em;margin:0;color:var(--gris);font-size:16px;line-height:1.55}
-.accord .link{margin-left:10px;white-space:nowrap}
+.accord .link{margin-right:16px;white-space:nowrap}
 .accord [hidden]{display:none}
 
 /* ---------- Mise en page ---------- */
@@ -264,10 +264,8 @@ blockquote{margin:0 0 28px;font:400 clamp(27px,3.3vw,45px)/1.22 var(--titre);tex
 .soir + .film{margin-top:clamp(40px,6vw,80px)}
 .film.local{max-width:1000px;margin-inline:auto}
 .film.local video{object-fit:contain}
-.paire{display:flex;gap:14px;margin-top:clamp(30px,4vw,56px)}
-.paire .l{flex:1.3333 1 0;width:0}
-.paire .p{flex:.7506 1 0;width:0}
-@media(max-width:600px){.paire{flex-direction:column}.paire .l,.paire .p{width:100%;flex:none}}
+.deux + .film{margin-top:clamp(34px,4.6vw,64px)}
+.soir .suite{margin:0;align-self:end}
 @media(max-width:820px){
   .dernier,.soir{grid-template-columns:minmax(0,1fr)}.soir.rev>div{order:0}.dernier .affiche{max-width:420px}
   .an{grid-template-columns:minmax(0,1fr);gap:4px}.an>h3{position:static}
@@ -288,7 +286,7 @@ blockquote{margin:0 0 28px;font:400 clamp(27px,3.3vw,45px)/1.22 var(--titre);tex
 .route li + li{border-top:1px solid var(--trait)}
 .route .am{justify-self:end;order:3;max-width:100%}
 .route p{order:2;color:var(--gris)}
-.route span{color:var(--or-f);font-weight:500}
+.route div span{color:var(--or-f);font-weight:500}
 .route h3{font-size:clamp(26px,2.8vw,38px)}
 .maqam{margin-top:36px}
 .choix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;--corps:clamp(56px,6.4vw,92px)}
@@ -306,7 +304,6 @@ blockquote{margin:0 0 28px;font:400 clamp(27px,3.3vw,45px)/1.22 var(--titre);tex
 .regle button.on::before{scale:1.45;background:var(--creme)}
 .jouer{display:flex;gap:18px 28px;align-items:center;flex-wrap:wrap}
 .jouer p{margin:0;flex:1 1 300px;font-size:20px}
-.tableau{margin-top:clamp(52px,7vw,96px);align-items:center;grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}
 .note{margin-top:34px;padding-top:26px;border-top:1px solid rgba(217,178,106,.45);display:flex;gap:28px;align-items:center;--corps:74px}
 .mots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(36px,4.6vw,64px) clamp(22px,3vw,44px);--corps:clamp(74px,7.6vw,108px);--max:clamp(92px,8.8vw,124px)}
 .mots>div{display:grid;grid-template-rows:clamp(98px,9.4vw,132px) auto 1fr}
@@ -316,7 +313,6 @@ blockquote{margin:0 0 28px;font:400 clamp(27px,3.3vw,45px)/1.22 var(--titre);tex
 @media(max-width:820px){
   .route li{grid-template-columns:minmax(0,1fr) auto;gap:10px 18px}.route .am{order:0;grid-column:2;grid-row:1}.route li>div{grid-column:1;grid-row:1}.route p{grid-column:1/-1}
   .choix{grid-template-columns:repeat(2,minmax(0,1fr))}.choix button{min-height:136px}
-  .tableau{grid-template-columns:minmax(0,1fr)}
   .mots{grid-template-columns:repeat(2,minmax(0,1fr))}
   .regle{margin-inline:16px}.regle button{width:36px;font-size:13px}.regle button::before{width:26px;height:26px;margin-top:11px}
 }
@@ -324,11 +320,11 @@ blockquote{margin:0 0 28px;font:400 clamp(27px,3.3vw,45px)/1.22 var(--titre);tex
 /* ---------- Photos ---------- */
 .gt{margin:0 0 18px}
 .gt small{font:400 15px var(--texte);color:var(--gris);margin-left:10px}
-.galerie{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:clamp(40px,5vw,72px);--base:244px}
-.galerie a{flex:var(--r) 1 calc(var(--r)*var(--base));max-width:calc(var(--r)*430px);cursor:zoom-in;overflow:hidden}
+.galerie{display:flex;gap:12px;margin-bottom:clamp(40px,5vw,72px)}
+.galerie a{flex:var(--r) 1 0;min-width:0;cursor:zoom-in;overflow:hidden}
 .galerie img{width:100%;height:100%;aspect-ratio:var(--r);object-fit:cover;transition:transform .6s}
 .galerie a:hover img{transform:scale(1.03)}
-@media(max-width:600px){.galerie{gap:8px;--base:118px}}
+@media(max-width:600px){.galerie{flex-wrap:wrap;gap:8px}.galerie a{flex-basis:calc(var(--r)*46.5%)}}
 dialog.vue{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100dvh}
 dialog.vue::backdrop{background:rgba(11,14,24,.95)}
 dialog.vue figure{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:64px 80px 24px}

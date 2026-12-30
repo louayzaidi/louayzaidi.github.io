@@ -1,3 +1,4 @@
+/* © 2026 Association Al Wasl et auteurs. Tous droits réservés. Copie interdite sans accord écrit : voir mentions-legales.html */
 /* Al Wasl : menu, calligraphie qui s'écrit, films, visionneuse, maqâms, formulaire */
 {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
